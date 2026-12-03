@@ -37,7 +37,11 @@
 | 02 | 实验二：Transformer结构理解 | [📖 View](./docs/tutorial/实验课2.pdf) | [💻 Link](./code/tutorial2) |
 | 03 | 实验三：模型训练基础教学 | [📖 View](./docs/tutorial/实验课3.pdf) | [💻 Link](./code/tutorial3) |
 | 04 | 实验四：模型微调基础教学 | [📖 View](./docs/tutorial/实验课4.pdf) | [💻 Link](./code/tutorial4) |
-
+| 04 | 实验五：以2D目标检测为例的数据采集、标注与模型验证 | [📖 View](./docs/tutorial/实验课5.pdf) | [💻 Link](./code/tutorial4) |
+| 04 | 实验六：开放集识别实验：CLIP零样本分类 | [📖 View](./docs/tutorial/实验课6.pdf) | [💻 Link](./code/tutorial4) |
+| 04 | 实验七：提示学习实验：CoOp与CoCoOp | [📖 View](./docs/tutorial/实验课7.pdf) | [💻 Link](./code/tutorial4) |
+| 04 | 实验八：基于CLIP的零样本学习与对抗鲁棒性实验 | [📖 View](./docs/tutorial/实验课8.pdf) | [💻 Link](./code/tutorial4) |
+| 04 | 实验九：模型微调基础教学 | [📖 View](./docs/tutorial/实验课9.pdf) | [💻 Link](./code/tutorial4) |
 > *注：后续实验内容将持续更新，敬请关注。*
 
 ---
